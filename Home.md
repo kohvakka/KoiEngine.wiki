@@ -13,7 +13,7 @@ KoiEngine is simple C++ game engine that is based on [chili DirectX9 framework](
 
 ## I'm really n00b, can I still use this?
 
-[Check this](https://github.com/TheKooxd/KoiEngine/wiki/getStarted).
+[Check this](https://github.com/TheKooxd/KoiEngine/wiki/Getting Started).
 
 ## The Engine looks really boring and messy. 
 
