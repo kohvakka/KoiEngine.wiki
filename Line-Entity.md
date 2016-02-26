@@ -38,7 +38,7 @@ Result:
 
 *) You can teorically spawn as many as you want but ``entMem[]`` is only 1000 slots so over 1000 will never be saved anywhere=No more lines
 
-Random spawn uses pseudoradom ``rand()`` function so fist spawn location will allways be same becase pseudorandom clock will be read at same point allways. Adding random delay will change this, see time.h.
+Random spawn uses pseudoradom ``rand()`` function so first spawn location will allways be same becase pseudorandom clock will be read at same point allways. Adding random delay will change this, see time.h.
 
 ## See Also
 - [Spawn()](Spawn())
