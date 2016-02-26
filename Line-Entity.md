@@ -24,7 +24,7 @@
 
 ## Usage
 
-Line entity is same as [line()](line()) but as it is spawned as entity, it has some extra features like collision with player, entity id and random spawn. At the moment (pre_alpha0.2) touching line entitys hitbox will result as "Game Over" message.
+Line entity is same as [line()](line()) but as it is spawned as entity, it has some extra features like collision with player, entity id and random spawn. At the moment (pre_alpha0.2) touching line entity's hitbox will result as "Game Over" message.
 
 In testing I normally use about three lines so let pick it for ``ent Count``. Entity ID is static 1 becase changing this will spawn diffrent thing. Lenght can be everthing as long as it will not go over windows borders, let's pick 30. Color is randomized by ``Spawn()`` function, so we can leave next three variables 0. Last variable defines the facing of line, or techincally which side of starting point will the lenght ammount of pixels be added. I like when lines go to left so identifier will be 3. So we get following function call:
 
