@@ -1,6 +1,6 @@
 # line()
 
-| Table Of Contents  |
+| Table Of Content  |
 | :-------------: |
 | 1. [Syntax](#syntax)|
 | 2. [Usage](#usage)|
