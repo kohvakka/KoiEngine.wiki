@@ -39,4 +39,4 @@ This will draw following to screen:
 If clip boolean is true, line() will check from the origin spot if the rectangle will fit in to place. If not will move it so it fits. 
 
 ## See Also
-- For entity line() check [spawn(id1)](https://github.com/TheKooxd/KoiEngine/wiki/spawn(id1))
+- For entity line() check [line entity](https://github.com/TheKooxd/KoiEngine/wiki/line entity)
